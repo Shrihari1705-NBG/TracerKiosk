@@ -44,4 +44,22 @@
     <string name="department_mission_3">• ಸಮಾಜಕ್ಕೆ ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಲು ವೃತ್ತಿಪರ ನೈತಿಕತೆ, ನಾಯಕತ್ವ ಗುಣಗಳು, ತಂಡದ ಕೆಲಸ ಮತ್ತು ಜೀವನಪರ್ಯಂತ ಕಲಿಕೆಯನ್ನು ಬೆಳೆಸುವುದು.</string>
 
 
+    <!-- About Screen -->
+    <string name="about_screen_title">ಟ್ರೇಸರ್ ಬಗ್ಗೆ</string>
+    <string name="about_copyright">© 2026 ಟ್ರೇಸರ್ ತಂಡ</string>
+
+    <!-- Guide Card -->
+    <string name="about_guide_image">ಯೋಜನೆಯ ಮಾರ್ಗದರ್ಶಕರು</string>
+    <string name="about_guide_description">"Tracer" ಯೋಜನೆಯ ಮಾರ್ಗದರ್ಶಕರು</string>
+    <string name="about_assistant_professor">ಸಹಾಯಕ ಪ್ರಾಧ್ಯಾಪಕರು</string>
+
+    <!-- App Information -->
+    <string name="about_version">ಆವೃತ್ತಿ %1$s</string>
+    <string name="about_app_description">ಟ್ರೇಸರ್ ಕಿಯೋಸ್ಕ್ ಎಂಬುದು "Tracer" ನ ಒಂದು ವ್ಯವಸ್ಥೆಯಾಗಿದ್ದು, ಇದು ವಿಭಾಗದೊಳಗೆ ಸಂಚರಿಸಲು ಮತ್ತು ವಿಭಾಗದ ಸಹಾಯವಾಣಿ ಕೇಂದ್ರವನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</string>
+
+    <!-- Developer Card -->
+    <string name="about_developer_role">ವಿದ್ಯಾರ್ಥಿ ಆಂಡ್ರಾಯ್ಡ್ ಡೆವಲಪರ್</string>
+    <string name="about_developer_description">ಸ್ಮಾರ್ಟ್ ಕ್ಯಾಂಪಸ್ ಒಳಾಂಗಣ ನ್ಯಾವಿಗೇಶನ್‌ಗಾಗಿ ಟ್ರೇಸರ್ ಕಿಯೋಸ್ಕ್ ಆಂಡ್ರಾಯ್ಡ್ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ. ಅಪ್ಲಿಕೇಶನ್ ಆರ್ಕಿಟೆಕ್ಚರ್, ಆಧುನಿಕ Jetpack Compose ಬಳಕೆದಾರ ಇಂಟರ್ಫೇಸ್, ಒಳಾಂಗಣ ನ್ಯಾವಿಗೇಶನ್ ಎಂಜಿನ್, A* ಪಾತ್‌ಫೈಂಡಿಂಗ್, ಸಂವಾದಾತ್ಮಕ ಮಹಡಿ ನಕ್ಷೆ ಮತ್ತು ಸಂಪೂರ್ಣ ಕಿಯೋಸ್ಕ್ ನ್ಯಾವಿಗೇಶನ್ ಅನುಭವವನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ.</string>
+    <string name="about_technologies">ತಂತ್ರಜ್ಞಾನಗಳು: Kotlin • Jetpack Compose • MVVM • A* Pathfinding • Material 3</string>
+    <string name="about_contributors">ಇತರ ಕೊಡುಗೆದಾರರು: Vageesh Gaonkar • Shreesha Tembe • Shubhangi Naik</string>
 </resources>

@@ -28,6 +28,8 @@ import com.tracer.kiosk.presentation.components.about.GuideCard
 import com.tracer.kiosk.presentation.components.common.TracerBackground
 import com.tracer.kiosk.presentation.components.sidebar.Sidebar
 import com.tracer.kiosk.presentation.navigation.Screen
+import androidx.compose.ui.res.stringResource
+import com.tracer.kiosk.R
 
 @Composable
 fun AboutScreen(
@@ -81,7 +83,7 @@ fun AboutScreen(
 
                 // Page Title
                 Text(
-                    text = "About",
+                    text = stringResource(R.string.about_screen_title),
                     modifier = Modifier.fillMaxWidth(),
                     textAlign = TextAlign.Center,
                     style = MaterialTheme.typography.headlineMedium
@@ -132,12 +134,13 @@ fun AboutScreen(
                 Spacer(modifier = Modifier.height(24.dp))
 
                 Text(
-                    text = "© 2026 Team Tracer",
+                    text = stringResource(R.string.about_copyright),
                     modifier = Modifier.fillMaxWidth(),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.50f),
                     textAlign = TextAlign.End
                 )
+
             }
         }
     }

@@ -44,4 +44,22 @@
     <string name="department_mission_3">• समाज की प्रभावी सेवा के लिए व्यावसायिक नैतिकता, नेतृत्व गुण, टीमवर्क और आजीवन सीखने की भावना विकसित करना।</string>
 
 
+    <!-- About Screen -->
+    <string name="about_screen_title">ट्रेसर के बारे में</string>
+    <string name="about_copyright">© 2026 टीम ट्रेसर</string>
+
+    <!-- Guide Card -->
+    <string name="about_guide_image">परियोजना मार्गदर्शक</string>
+    <string name="about_guide_description">"Tracer" परियोजना के मार्गदर्शक</string>
+    <string name="about_assistant_professor">सहायक प्राध्यापक</string>
+
+    <!-- App Information -->
+    <string name="about_version">संस्करण %1$s</string>
+    <string name="about_app_description">ट्रेसर कियोस्क "Tracer" का एक प्लेटफॉर्म है, जो विभाग के अंदर नेविगेट करने और विभाग के हेल्पडेस्क को खोजने में सहायता करता है।</string>
+
+    <!-- Developer Card -->
+    <string name="about_developer_role">छात्र Android डेवलपर</string>
+    <string name="about_developer_description">स्मार्ट कैंपस नेविगेशन के लिए Tracer Kiosk Android एप्लिकेशन को डिज़ाइन और विकसित किया। इसमें एप्लिकेशन आर्किटेक्चर, आधुनिक Jetpack Compose यूज़र इंटरफ़ेस, इनडोर नेविगेशन इंजन, A* पाथफाइंडिंग, इंटरैक्टिव फ्लोर मैप और संपूर्ण कियोस्क नेविगेशन अनुभव लागू किया गया।</string>
+    <string name="about_technologies">तकनीक: Kotlin • Jetpack Compose • MVVM • A* Pathfinding • Material 3</string>
+    <string name="about_contributors">अन्य योगदानकर्ता: Vageesh Gaonkar • Shreesha Tembe • Shubhangi Naik</string>
 </resources>

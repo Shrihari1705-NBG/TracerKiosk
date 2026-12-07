@@ -1,3 +1,4 @@
+
 package com.tracer.kiosk.presentation.components.about
 
 import androidx.compose.foundation.Image
@@ -14,16 +15,15 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.tracer.kiosk.R
-
 
 @Composable
 fun GuideCard(
     modifier: Modifier = Modifier
 ) {
-
     Row(
         modifier = modifier
             .height(250.dp)
@@ -32,20 +32,15 @@ fun GuideCard(
                 shape = RoundedCornerShape(24.dp)
             )
             .padding(24.dp),
-
         verticalAlignment = Alignment.CenterVertically
     ) {
-
-        // Faculty Image
         Image(
             painter = painterResource(R.drawable.faculty_vijayalaxmi_kalal),
-            contentDescription = "Guide",
-
+            contentDescription = stringResource(R.string.about_guide_image),
             modifier = Modifier
                 .width(170.dp)
                 .fillMaxHeight()
                 .clip(RoundedCornerShape(12.dp)),
-
             contentScale = ContentScale.Crop
         )
 
@@ -55,7 +50,6 @@ fun GuideCard(
             modifier = Modifier.weight(1f),
             verticalArrangement = Arrangement.Center
         ) {
-
             Text(
                 text = "Prof. Vijayalaxmi Kalal",
                 style = MaterialTheme.typography.headlineMedium,
@@ -66,7 +60,7 @@ fun GuideCard(
             Spacer(modifier = Modifier.height(12.dp))
 
             Text(
-                text = "Guide for project \"Tracer\"",
+                text = stringResource(R.string.about_guide_description),
                 style = MaterialTheme.typography.titleLarge,
                 color = Color.White
             )
@@ -77,23 +71,16 @@ fun GuideCard(
                 shape = RoundedCornerShape(50.dp),
                 color = MaterialTheme.colorScheme.surface
             ) {
-
                 Text(
-                    text = "Assistant Professor",
-
+                    text = stringResource(R.string.about_assistant_professor),
                     modifier = Modifier.padding(
                         horizontal = 32.dp,
                         vertical = 12.dp
                     ),
-
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.primary
                 )
-
             }
-
         }
-
     }
-
 }

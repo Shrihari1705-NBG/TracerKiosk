@@ -1,3 +1,4 @@
+
 package com.tracer.kiosk.presentation.components.about
 
 import androidx.compose.foundation.layout.Arrangement
@@ -12,14 +13,15 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.tracer.kiosk.R
 
 @Composable
 fun DeveloperCard(
     modifier: Modifier = Modifier
 ) {
-
     Card(
         modifier = modifier,
         shape = RoundedCornerShape(28.dp),
@@ -30,14 +32,12 @@ fun DeveloperCard(
             defaultElevation = 8.dp
         )
     ) {
-
         Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(32.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-
             Text(
                 text = "Shrihari N B Goudru",
                 style = MaterialTheme.typography.headlineMedium,
@@ -46,28 +46,27 @@ fun DeveloperCard(
             )
 
             Text(
-                text = "Student Android Developer",
+                text = stringResource(R.string.about_developer_role),
                 style = MaterialTheme.typography.titleLarge,
                 color = Color.White.copy(alpha = 0.90f),
                 fontWeight = FontWeight.SemiBold
             )
 
             Text(
-                text = "Designed and developed the Tracer Kiosk Android application for smart campus navigation. Implemented the application architecture, modern Jetpack Compose user interface, indoor navigation engine, A* pathfinding implementation, interactive floor map visualization, and the complete kiosk navigation experience.",
+                text = stringResource(R.string.about_developer_description),
                 style = MaterialTheme.typography.bodyLarge,
                 color = Color.White.copy(alpha = 0.95f)
             )
 
             Text(
-                text = "Technologies: Kotlin • Jetpack Compose • MVVM • A* Pathfinding • Material 3",
+                text = stringResource(R.string.about_technologies),
                 style = MaterialTheme.typography.titleMedium,
                 color = Color.White,
                 fontWeight = FontWeight.SemiBold
             )
 
-
             Text(
-                text = "Other Contributers: Vageesh Gaonkar • Shreesha Tembe • Shubhangi Naik",
+                text = stringResource(R.string.about_contributors),
                 style = MaterialTheme.typography.titleLarge,
                 color = Color.White,
                 fontWeight = FontWeight.ExtraBold

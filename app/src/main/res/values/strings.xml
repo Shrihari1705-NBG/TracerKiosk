@@ -46,5 +46,23 @@
     <string name="department_mission_2">• Encourage innovation, research, and project-based learning to develop competent professionals with problem-solving abilities.</string>
     <string name="department_mission_3">• Instill professional ethics, leadership qualities, teamwork, and lifelong learning to serve society effectively.</string>
 
+    <!-- About Screen -->
+    <string name="about_screen_title">About</string>
+    <string name="about_copyright">© 2026 Team Tracer</string>
+
+    <!-- Guide Card -->
+    <string name="about_guide_image">Project Guide</string>
+    <string name="about_guide_description">Guide for project "Tracer"</string>
+    <string name="about_assistant_professor">Assistant Professor</string>
+
+    <!-- App Information -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_app_description">Tracer Kiosk is an environment of "Tracer" which helps to navigate around department and Helpdesk at the Department.</string>
+
+    <!-- Developer Card -->
+    <string name="about_developer_role">Student Android Developer</string>
+    <string name="about_developer_description">Designed and developed the Tracer Kiosk Android application for smart campus navigation. Implemented the application architecture, modern Jetpack Compose user interface, indoor navigation engine, A* pathfinding implementation, interactive floor map visualization, and the complete kiosk navigation experience.</string>
+    <string name="about_technologies">Technologies: Kotlin • Jetpack Compose • MVVM • A* Pathfinding • Material 3</string>
+    <string name="about_contributors">Other Contributors: Vageesh Gaonkar • Shreesha Tembe • Shubhangi Naik</string>
 
 </resources>
